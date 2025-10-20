@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.imaggoole img{
+    width: 500px;
+    margin-top: 100px;
+    margin-bottom: 10px;
+    margin-left: 30%;
+
+}
+input{
+    border: none;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    padding-right: 16px;
+    font-size: 1rem;
+    margin-top: 30px;
+    margin-left:250px;
+    border-radius: 30px;
+    width: 750px;
+    box-shadow: 0 1px 6px rgba(0, 0 , 0, 0.2);
+}
+.google-button{
+    margin-left: 35%;
+    margin-top: 20px;
+    font-size: 1rem;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.button1{
+    margin-left: 20%;
+    margin-top: -65px;
+
+}
